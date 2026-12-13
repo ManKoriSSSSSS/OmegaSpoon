@@ -31,7 +31,7 @@ thats it
 * <img src="svg/emoji_u1f3f4_e0076_e0065_e0061_e007f.svg" height="20"> **VE-A** — Capital
 * <img src="svg/emoji_u1f3f3_200d_1f30e.svg" height="20"> **🏳️‍🌎** — Earth / World
 * <img src="svg/emoji_u1f3f3_200d_1f315.svg" height="20"> **🏳️‍🌕** — Moon
-* <img src="svg/emoji_u1f3f3_200d_1f422.svg" height="20"> **🏳️‍🐢** — Turtle Island
+* <img src="svg/emoji_u1f3f3_200d_1f422.svg" height="20"> **🏳️‍🐢** — Torres Strait Islander
 * <img src="svg/emoji_u1f3f3_200d_1f7e7_200d_2b1b_200d_1f7e7.svg" height="20"> **🏳️‍🟧‍⬛‍🟧** — Refugee Nation
 * <img src="svg/emoji_u1f3f3_200d_1f9ca.svg" height="20"> **🏳️‍🧊** — True South
 * <img src="svg/emoji_u1f3f3_200d_1fa83.svg" height="20"> **🏳️‍🪃** — Australian Aboriginal
