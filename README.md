@@ -28,7 +28,7 @@ thats it
 * <img src="svg/emoji_u1f3f4_e0062_e0072_e006d_e0061_e007f.svg" height="20"> **BR-MA** — Maranhão
 * <img src="svg/emoji_u1f3f4_e0062_e0072_e0073_e0070_e007f.svg" height="20"> **BR-SP** — São Paulo
 * <img src="svg/emoji_u1f3f4_e0072_e0075_e0069_e006e_e007f.svg" height="20"> **RU-IN** — Ingushetia
-* <img src="svg/emoji_u1f3f4_e0076_e0065_e0061_e007f.svg" height="20"> **VE-A** — Amazonas (Venezuela)
+* <img src="svg/emoji_u1f3f4_e0076_e0065_e0061_e007f.svg" height="20"> **VE-A** — Capital
 * <img src="svg/emoji_u1f3f3_200d_1f30e.svg" height="20"> **🏳️‍🌎** — Earth / World
 * <img src="svg/emoji_u1f3f3_200d_1f315.svg" height="20"> **🏳️‍🌕** — Moon
 * <img src="svg/emoji_u1f3f3_200d_1f422.svg" height="20"> **🏳️‍🐢** — Turtle Island
