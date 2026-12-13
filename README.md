@@ -3,8 +3,17 @@ a random emoji font i made in style of babelstone, it doesnt have countries _**y
 
 ![Proof it works](https://github.com/ManKoriSSSSSS/OmegaSpoon/blob/main/proof.png?raw=true)
 
-# All the flags
-Bonaire (BQ, NL-BQ1)
-Antarctic Treaty (AQ)
-True South (White Flag ZWJ Ice)
-yeah im not listing them all im lazy
+# How to add a flag
+Add a PR, then upload a flag into commits, if its good i will add it, if its not, nope im not adding it 
+
+pointing to svg/emoji_u1f1e8_1f1f8.svg so for PRs, also i need flags of:
+
+USA
+
+Canada
+
+Russia
+
+Serbia
+
+thats it
